@@ -25,15 +25,36 @@ body {
   padding: 28px;
 }
 
-.article-title {
+.article-header {
   width: min(100%, 920px);
   margin: 0 auto;
+}
+
+.article-title {
+  width: 100%;
+  margin: 0;
   color: #181b1e;
   font-size: 48px;
   font-weight: 850;
   letter-spacing: -0.025em;
   line-height: 1.1;
   text-align: center;
+}
+
+.article-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 10px;
+  color: #353d44;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.article-meta time {
+  white-space: nowrap;
 }
 
 /* Oil-market narrative */
@@ -536,6 +557,8 @@ body {
     min-height: 66px;
   }
 }
+
+
 
 
 
